@@ -1,0 +1,53 @@
+# ========================================================
+# .gitignore for Python Flask LLM Backend
+# ========================================================
+
+# --- Python / Conda ---
+# Ignore virtual environment folders
+env/
+venv/
+ENV/
+.env
+
+# Ignore Python bytecode and cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ignore distribution / packaging
+/dist/
+/build/
+*.egg-info/
+*.egg
+
+
+# --- Firebase - CRITICAL SECURITY ---
+# Ignore the Firebase service account key. This file should NEVER be committed.
+firebase-service-account.json
+
+
+# --- Model Files ---
+# Ignore the large model files. They should be downloaded separately, not stored in Git.
+# The '!' negates the rule, so the empty .gitkeep file IS tracked.
+models/*
+!models/.gitkeep
+
+
+# --- Notebooks ---
+# Ignore the Jupyter Notebook checkpoints folder
+notebooks/.ipynb_checkpoints
+
+
+# --- IDE / Editor specific ---
+.vscode/
+.idea/
+*.swp
+*~
+
+
+# --- OS specific ---
+# Ignore macOS specific files
+.DS_Store
+
+# Ignore Windows specific files
+Thumbs.db

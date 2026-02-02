@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]  # The server that runs the FastAPI app
+python-multipart   # For handling form data if needed
+waitress
+# Firebase
+firebase-admin
+
+# ML Libraries
+torch
+transformers
+peft
+bitsandbytes
+accelerate
+sentencepiece

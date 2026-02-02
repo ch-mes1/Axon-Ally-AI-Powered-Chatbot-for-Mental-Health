@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "614760128084",
+    "project_id": "axon-ally-app-bc1fd",
+    "storage_bucket": "axon-ally-app-bc1fd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:614760128084:android:258a834548aa7e513457c1",
+        "android_client_info": {
+          "package_name": "com.example.axon_ally_frontend"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "614760128084-6he0bb9rk90p3q3h6vp8crlqrrkqs3lf.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.axon_ally_frontend",
+            "certificate_hash": "6cb10116e16e0c6080d41246a11ca291e5c81513"
+          }
+        },
+        {
+          "client_id": "614760128084-8m8jqejd7mdsrml96nc6pbfd3de8j3n8.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAARxeAVbv0H41SwNcdsjVOzwWt518CLKg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "614760128084-8m8jqejd7mdsrml96nc6pbfd3de8j3n8.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "614760128084-39c85hphjgjookt72pp4taephfr526um.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.axonAllyFrontend"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

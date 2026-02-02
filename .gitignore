@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+.env
+venv/
+
+# AI Models & Data
+*.h5
+*.pkl
+*.pt
+*.onnx
+*.bin
+data/
+datasets/
+models/*.pkl
+models/*.pt
+
+# Flutter
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+
+# OS
+.DS_Store
+Thumbs.db
